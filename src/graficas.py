@@ -15,3 +15,17 @@ def graficar_frecuencia(datos):
     plt.grid(axis="y")
     plt.tight_layout()
     plt.show()
+    
+    
+def graficar_frecuencia_acumulada(datos):
+    plt.figure(figsize=(10, 6))
+    
+    plt.plot(datos['magnitude_value_M'], datos['Magnitud_Media'],datos['N(M)'],marker='o')
+        
+    plt.title('Frecuencia acumulada de eventos sismicos')
+    plt.xlabel('Magnitud del evento sismico')
+    plt.ylabel('Cantidad acumulada de eventos')
+    
+    plt.grid(True)
+    plt.tight_layout()
+    plt.show()
