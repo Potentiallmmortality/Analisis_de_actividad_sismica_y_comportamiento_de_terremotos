@@ -21,7 +21,7 @@ def graficar_frecuencia(datos):
 def graficar_frecuencia_acumulada_log10(datos):
     plt.figure(figsize=(10, 6))
     
-    plt.plot( 
+    plt.scatter( 
             datos['Magnitud_Media'],
             datos['N(M)'],
             marker='o',
